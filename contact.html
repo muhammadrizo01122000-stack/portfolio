@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="crossorigin="anonymous"referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="./contact.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="contact-header">
+        <nav class="nav-links">
+            <a class="nav-logo" href="index.html">
+                <h1>TheDarkness</h1>
+            </a>
+
+            <div class="nav-mobile">
+                <a class="menu-toggle" href="#primary-navigation">
+                    <span class="menu-toggle_bar"></span>
+                    <span class="menu-toggle_bar"></span>
+                    <span class="menu-toggle_bar"></span>
+                </a>
+
+                <div class="nav-links" id="primary-navigation">
+                    <ul>
+                        <li>
+                            <a href="index.html#home">home</a>
+                        </li>
+                        <li>
+                            <a href="index.html#About">About</a>
+                        </li>
+                        <li>
+                            <a href="index.html#education">education</a>
+                        </li>
+                        <li>
+                            <a href="index.html#Hobby">Hobby</a>
+                        </li>
+                        <li>
+                            <a href="index.html#portfolio">Portfolio</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <a class="nav-overlay" href="#"></a>
+            </div>
+
+            <form action="index.html">
+                <button type="submit">Home</button>
+            </form>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact">
+            <form class="contact-form" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@exemple.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is it about?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <input type="message" id="message" rows="6" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
